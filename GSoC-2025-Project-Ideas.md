@@ -222,8 +222,8 @@ The goal of this project is to test SPF integration with Z3 string constraint so
 The main goal of this project is to support throwing a runtime exception for some of the summarized functions such as `String.substring`. Also, this project should build on [SPF](https://github.com/SymbolicPathFinder/jpf-symbc) Java 11 Gradle support, which implies fixing existing issues. This project will extend SPF branch `sv-comp`.
 
 
-**Difficulty:** Medium  
-**Scope:** 175 hours    
+**Difficulty:** Medium
+**Scope:** 350 hours    
 **Required skills:** Knowledge of Symbolic Pathfinder   
 **Possible Mentors:** Soha
 
@@ -232,7 +232,7 @@ The main goal of this project is to support throwing a runtime exception for som
 #### ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) Support portfolio of solvers in SPF
 
 **Description:**
-The main goal of this project is to enable the simultaneous invocation of multiple solvers, terminating the wait as soon as any solver returns a satisfiable result. This approach is expected to enhance [SPF's](https://github.com/SymbolicPathFinder/jpf-symbc) ability to handle a broader range of constraints. This project will extend SPF branch `sv-comp`.
+The main goal of this project is to enable the simultaneous invocation of multiple solvers, terminating the wait as soon as any solver returns a satisfiable result. This approach is expected to enhance [SPF's](https://github.com/SymbolicPathFinder/jpf-symbc) ability to handle a broader range of constraints. This project will extend SPF branch `sv-comp`. 
 
 
 **Difficulty:** Hard  
