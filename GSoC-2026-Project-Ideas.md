@@ -29,19 +29,19 @@ A possible proposal template can be found at the bottom of our GSoC page: [[JPF 
 
 <!-- * [Automatic program repair using annotations](#automatic-program-repair-using-annotations) <Bach><Vaibhav><Eric><Corina> -->
 
-### Symbolic Pathfinder (SPF)
+<!-- ### Symbolic Pathfinder (SPF) -->
 
 <!-- * ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [Support Java 11+ for SPF](#support-java-11-for-spf) <Yannic><Corina> -->
 
 <!-- * [Support gradle for SPF](#support-gradle-for-spf) <Yannic><Corina> -->
 
-* ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [String Constraint Solver Integration in SPF](#improving-string-analysis-in-spf) <Yannic><Corina><Elena><Soha>
+<!-- * ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [String Constraint Solver Integration in SPF](#improving-string-analysis-in-spf) <Yannic><Corina><Elena><Soha> -->
 
-* ![#FFD700](https://placehold.co/15x15/FFD700/FFD700.png) [Support runtime exceptions in SPF](#runtime-exception-in-spf) <Soha>
+<!-- * ![#FFD700](https://placehold.co/15x15/FFD700/FFD700.png) [Support runtime exceptions in SPF](#runtime-exception-in-spf) <Soha> -->
 
-* ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [Support a portfolio of solvers in SPF](#solvers-portfolio-in-spf) <Soha>
+<!-- * ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [Support a portfolio of solvers in SPF](#solvers-portfolio-in-spf) <Soha> -->
 
-* ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [Use LLM to generate sound reduction rules in SPF](#llm-reduction-rules-in-spf) <Soha>
+<!-- * ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [Use LLM to generate sound reduction rules in SPF](#llm-reduction-rules-in-spf) <Soha> -->
 
 <!-- * [Support Bit-Vector Floating Point in SPF](#bvfloating-point-in-spf) <Soha> -->
 
@@ -99,7 +99,7 @@ A possible proposal template can be found at the bottom of our GSoC page: [[JPF 
 
 
 
-### Environment and Test Case Generation
+<!-- ### Environment and Test Case Generation -->
 
 <!-- * [Environment and Test Case Generation for Specific Domains](#environment-and-test-case-generation-for-specific-domains) <Oksana> -->
 
@@ -125,6 +125,10 @@ A possible proposal template can be found at the bottom of our GSoC page: [[JPF 
 
 <!-- * [Symbolic data-race detection for Habanero Java](#symbolic-data-race-detection-for-habanero-java) <Eric> -->
 
+
+ ### Java Ranger (JR) 
+
+ * ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) [Support Floating Point in JR](#fp-path-merging) <Soha>
 
 
 ### Project Description
@@ -201,6 +205,7 @@ The goal of this project is to upgrade SPF to work with Java 11.
 
 -->
 
+<!-- 
 <a name="improving-string-analysis-in-spf"></a>
 #### ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) Robustify String solving for SPF
 
@@ -254,18 +259,18 @@ Solver constraints can become very complex, and very large. In this project, we 
 **Preferred skills:** LLM  
 **Possible Mentors:** Soha
 
+-->
 
 
-<!--
- 
-<a name="minimize-testcases-path-merging"></a>
-#### Minimizing Test-Cases for Branch Coverage of Path-Merged Regions
+<a name="fp-path-merging"></a>
+#### ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) Support Floating Point Constraints for Path-Merged Regions
 
 **Description:**
-When generating test cases for path-merging more branch obligations could be covered with a single test case. In this project, we will focus on ways to minimize the number of test cases generated from path-merging for branch coverage criteria. 
+Java Ranger is a path-merging symbolic execution that is built on top of SPF, which is in turn built on top JPF. Instead of dynamically executing all execution paths, Java Ranger can collapse multiple paths into a single dynamic path, that has a disjunctive constraint describing the behaviour of the merged region. 
+In this project, we want to allow Java Ranger to summarize regions with floating point contraints. This means that we might first add some floating point support to the baseline symbolic execution, then, after that allow JR to include summarizes of these operation. 
 
-**Difficulty:** Medium  
+**Difficulty:** Hard  
+**Scope:** 350 hours  
 **Required skills:** Knowledge of Symbolic PathFinder.  
 **Preferred skills:** Knowledge of Java Ranger.  
 
--->
